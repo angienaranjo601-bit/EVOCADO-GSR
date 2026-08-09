@@ -1,4 +1,5 @@
 # EVOCADO GSR
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21863209.svg)](https://doi.org/10.5281/zenodo.21863209)
 
 **Versión 1.0.0**
 
@@ -194,14 +195,16 @@ python -m unittest discover -s tests -v
 
 ## Citación y DOI
 
-La información de autoría está en `CITATION.cff`. Para generar un DOI:
+Para citar el proyecto y acceder siempre a su versión más reciente:
 
-1. Publicar estos archivos en un repositorio de GitHub.
-2. Conectar el repositorio con Zenodo.
-3. Crear un release de GitHub, por ejemplo `v1.0.0`.
-4. Esperar a que Zenodo archive el release y asigne el DOI.
-5. Incorporar el DOI generado en una versión posterior de `CITATION.cff` y en
-   este README.
+Naranjo Garcia, Angie Sidney, & Conde Cotes, Carlos Arturo. (2026).
+*EVOCADO GSR: análisis de conductancia electrodérmica sincronizada con
+señales cardíacas*. Zenodo.
+https://doi.org/10.5281/zenodo.21863209
+
+Para citar específicamente la versión 1.0.0:
+
+https://doi.org/10.5281/zenodo.21863210
 
 ## Licencia
 
