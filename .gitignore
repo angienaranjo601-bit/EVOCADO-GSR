@@ -1,0 +1,42 @@
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Editores y sistema operativo
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Datos fisiológicos y resultados: no publicar por defecto
+data/
+datos/
+raw/
+resultados/
+exports/
+*.csv
+*.tsv
+*.txt
+*.xlsx
+*.xls
+*.acq
+*.edf
+*.bdf
+
+# requirements.txt sí pertenece al repositorio
+!requirements.txt
+
+# Este repositorio está destinado únicamente a EVOCADO GSR
+evocado_*.py
+!evocado_gsr_app.py
+consolidador_*.py
+EVOCADO_Suite.bat
+EVOCADO_Suite.command
+Iniciar_*.command
+iniciar_*.command
+!iniciar_EVOCADO_GSR.command
