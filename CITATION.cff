@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Si utiliza EVOCADO GSR, cite esta versión del software."
+title: "EVOCADO GSR: análisis de conductancia electrodérmica sincronizada con señales cardíacas"
+type: software
+authors:
+  - given-names: "Angie Sidney"
+    family-names: "Naranjo Garcia"
+    affiliation: "Universidad Industrial de Santander - Grupo Neurociencias y Comportamiento UIS - UPB"
+  - given-names: "Carlos Arturo"
+    family-names: "Conde Cotes"
+    affiliation: "Universidad Industrial de Santander - Grupo Neurociencias y Comportamiento UIS - UPB"
+version: 1.0.0
+date-released: 2026-08-07
+license: PolyForm-Noncommercial-1.0.0
+abstract: >-
+  Aplicación de escritorio en Python para procesar actividad electrodérmica
+  sincronizada con ECG, PPG, pulso o marcadores binarios cardíacos; calcula
+  diferencias consecutivas, normalizaciones Z, PTA y frecuencia cardíaca.
+keywords:
+  - electrodermal activity
+  - EDA
+  - galvanic skin response
+  - GSR
+  - peak-triggered average
+  - PTA
+  - heart rate
+  - psychophysiology
